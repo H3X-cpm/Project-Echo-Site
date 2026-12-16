@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0512" />
+  <title>About — PROJECT ECHO</title>
+  <link rel="icon" href="assets/logos/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="about">
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logos/logo.svg" alt="" onerror="this.style.display='none'">
+      <span>ECHO</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="games.html">Games</a>
+      <a href="about.html" class="active">About</a>
+      <a href="download.html" class="nav-cta">Notify Me</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="eyebrow">ABOUT</p>
+    <h1 class="page-title">
+      <span class="hero-line" data-text="THE">THE</span>
+      <span class="hero-line echo-line" data-text="STORY">STORY</span>
+    </h1>
+  </section>
+
+  <section class="about-section">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>Why Project Echo exists</h2>
+          <p>Echo started as a personal project — a way to keep a game library in the cloud
+             and install anything on any PC in one click. No ads. No subscriptions. No bloat.</p>
+          <p>Every feature is built around one idea: <strong>your games should follow you</strong>.</p>
+          <h2>Where it is now</h2>
+          <p>Echo is <strong>in active development</strong>. The launcher works, cloud installs work,
+             and this site is live. It's <em>not out yet</em> — public release comes once the
+             installer pipeline, game catalog, and settings UI are done.</p>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-orb"></div>
+          <div class="about-orb about-orb-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline-section">
+    <div class="section-inner">
+      <p class="eyebrow">TIMELINE</p>
+      <h2 class="section-title">How we got here.</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>Idea</h3>
+            <p>A cloud library for your own games.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>Launcher</h3>
+            <p>Electron app with resumable install manager.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>Cloud Engine</h3>
+            <p>Cloudflare R2 + presigned URLs + checksums.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>Website</h3>
+            <p>This site — live, but features still landing.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-future reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h3>Public Release</h3>
+            <p>Coming soon. Not out yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2 class="cta-title"><span>GET NOTIFIED</span></h2>
+    <a href="download.html" class="btn btn-hot btn-big">
+      <span>Notify Me</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/logos/logo.svg" alt="" onerror="this.style.display='none'">
+      <div><strong>PROJECT ECHO</strong><p>In development. Not out yet.</p></div>
+    </div>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="download.html">Notify</a>
+    </nav>
+    <p class="footer-copy">© <span id="year"></span> Project Echo.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
