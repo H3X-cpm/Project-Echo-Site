@@ -1,0 +1,13 @@
+/* ========== RESET & TOKENS ========== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #0a0512;
+  --bg-2: #12081e;
+  --surface: #1a0f2e;
+  --surface-2: #241638;
+  --border: #2a1b42;
+
+  --text: #f4eefb;
+  --text-dim: #b8a8d1;
+  --text-faint: #
