@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0512" />
+  <title>Features — PROJECT ECHO</title>
+  <link rel="icon" href="assets/logos/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="features">
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logos/logo.svg" alt="" onerror="this.style.display='none'">
+      <span>ECHO</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="features.html" class="active">Features</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="download.html" class="nav-cta">Notify Me</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="eyebrow">FEATURES</p>
+    <h1 class="page-title">
+      <span class="hero-line" data-text="EVERYTHING">EVERYTHING</span>
+      <span class="hero-line echo-line" data-text="COMING.">COMING.</span>
+    </h1>
+    <p class="section-sub">What's being built inside Project Echo.</p>
+  </section>
+
+  <section class="features-list">
+    <div class="section-inner">
+
+      <article class="feat reveal">
+        <div class="feat-index">01</div>
+        <div class="feat-body">
+          <span class="feat-tag">CLOUD</span>
+          <h2>Your library. Everywhere.</h2>
+          <p>Games live in a cloud bucket with a manifest that tracks titles, categories,
+             versions, and file checksums. Add a game once — it's everywhere.</p>
+        </div>
+        <div class="feat-visual v1"></div>
+      </article>
+
+      <article class="feat reverse reveal">
+        <div class="feat-index">02</div>
+        <div class="feat-body">
+          <span class="feat-tag">INSTALLER</span>
+          <h2>Steam-style installs.</h2>
+          <p>Chunked, resumable downloads. SHA-256 verification. Corrupt file? Echo re-fetches
+             only that file. Close the app mid-download — resume picks up right where it stopped.</p>
+        </div>
+        <div class="feat-visual v2"></div>
+      </article>
+
+      <article class="feat reveal">
+        <div class="feat-index">03</div>
+        <div class="feat-body">
+          <span class="feat-tag">LIBRARY</span>
+          <h2>Sorted by category.</h2>
+          <p>Racing, Roguelike, Indie, AAA — Echo groups games automatically. Search, filter,
+             and jump to the next one.</p>
+        </div>
+        <div class="feat-visual v3"></div>
+      </article>
+
+      <article class="feat reverse reveal">
+        <div class="feat-index">04</div>
+        <div class="feat-body">
+          <span class="feat-tag">LAUNCH</span>
+          <h2>One click. That's it.</h2>
+          <p>Installed games get a Play button. Echo spawns the executable in its own folder —
+             the same way Steam does.</p>
+        </div>
+        <div class="feat-visual v4"></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2 class="cta-title"><span>STAY IN THE LOOP</span></h2>
+    <a href="download.html" class="btn btn-hot btn-big">
+      <span>Notify Me</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/logos/logo.svg" alt="" onerror="this.style.display='none'">
+      <div><strong>PROJECT ECHO</strong><p>In development. Not out yet.</p></div>
+    </div>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="download.html">Notify</a>
+    </nav>
+    <p class="footer-copy">© <span id="year"></span> Project Echo.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
